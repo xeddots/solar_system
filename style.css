@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#sun {
+    width:2500px;
+    position: relative;
+    top: 100px;
+    left: -1200px;
+    
+}
+.planets{
+    position: absolute;
+    top: 300px;
+}
+#mars{
+    top: 800px;
+    left: 700px;
+    width: 200px;
+}
+#venus{
+    width: 400px;
+    top: 700px;
+    left: 1000px;
+}
+#earth{
+    top: 700px;
+    left: 1500px;
+    width: 400px;
+
+}
+#mars2{
+    top: 800px;
+    left: 2000px;
+    width: 300px;
+}
+#jupitar{
+    top: 600px;
+    width: 700px;
+    left: 2400px;
+}
+#saturn{
+    top: 700px;
+    width: 700px;
+    left: 3000px;
+}
+#uranus{
+    top: 700px;
+    width: 1000px;
+    left: 3500px;
+}
+#neptune{
+    top: 700px;
+    left: 4300px;
+    width: 700px;
+}
+#pluto{
+    width: 500px;
+    top: 800px;
+    left: 5100px;
+
+}
